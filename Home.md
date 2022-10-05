@@ -1,4 +1,5 @@
 Welcome to the led_display wiki!
+<br>
 Initial testing with just connecting IR LED straight to Raspberry Pi
 <br>
 <img src="https://user-images.githubusercontent.com/2476089/194089003-bd73e674-96e2-4a94-a769-a0e3914c5c3b.jpg" width="500">
